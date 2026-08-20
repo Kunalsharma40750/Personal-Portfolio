@@ -1,4 +1,4 @@
-# Personal-Portfolio
+
 # Personal Portfolio Website
 
 A responsive personal portfolio website built using **HTML, CSS, and JavaScript** to showcase my skills, projects, education, and contact information.
@@ -60,6 +60,3 @@ This project was created to practice and demonstrate my **frontend development s
 
 **Kunal**
 
-GitHub: Add your GitHub profile link here
-
-LinkedIn: Add your LinkedIn profile link here
